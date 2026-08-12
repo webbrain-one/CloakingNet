@@ -1,3 +1,5 @@
+
+
 # CloakingNet
 
 This repo contains the parts of original implementation of:
@@ -21,7 +23,7 @@ Arsen Sheverdin, Francesco Monticone, and Constantinos Valagiannopoulos - ["Phot
   ```
 - To activate the environment, run:
   ```bash
-  source activate cloaking_net
+  conda activate cloaking_net
   ```
 - In order to donwload the data, run:
   ```bash
@@ -60,7 +62,3 @@ Please cite our paper if you found this code useful and use it in your own work:
   url = {https://link.aps.org/doi/10.1103/PhysRevApplied.14.024054}
 }
 ```
-
-
-
-
